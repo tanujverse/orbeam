@@ -1,0 +1,31 @@
+[package]
+name = "airplay-sender"
+version = "0.11.0"
+edition = "2021"
+description = "Orbeam plays the sound of a Windows PC on a HomePod"
+license = "GPL-3.0-only"
+publish = false
+
+[dependencies]
+chacha20poly1305 = "0.10"
+hkdf = "0.12"
+mdns-sd = "0.13"
+num-bigint = "0.4"
+plist = "1"
+rand = "0.8"
+sha2 = "0.10"
+
+[build-dependencies]
+winresource = "0.1"
+
+[profile.release]
+strip = true
+
+[target.'cfg(not(target_os = "android"))'.dependencies]
+eframe = { version = "0.38", default-features = false, features = ["accesskit", "default_fonts", "glow", "x11"] }
+png = "0.18"
+
+[target."cfg(windows)".dependencies]
+tray-icon = "0.29"
+wasapi = "0.29"
+windows = { version = "0.62", features = ["Win32_Graphics_Dwm", "Win32_Media_Audio_Endpoints", "Win32_System_Com_StructuredStorage", "Win32_System_Registry", "Win32_System_Threading", "Win32_System_Variant", "Win32_UI_WindowsAndMessaging"] }
