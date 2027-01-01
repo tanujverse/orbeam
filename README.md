@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/glow.gif" width="380" alt="A black HomePod mini with orange and pink light moving around it">
-</p>
-
 <h1 align="center">Orbeam</h1>
 
 <p align="center">
