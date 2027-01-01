@@ -1,5 +1,5 @@
 ; Installs for the current user only, so Windows asks for no administrator rights.
-; Build: makensis -DVERSION=0.11.0 -DEXE=path/to/orbeam.exe -DOUT=Orbeam-Setup.exe orbeam.nsi
+; Build: makensis -DVERSION=1.0.0 -DEXE=path/to/orbeam.exe -DOUT=Orbeam-Setup.exe orbeam.nsi
 Target amd64-unicode ; the app is 64-bit only
 SetCompressor /SOLID lzma
 !include MUI2.nsh

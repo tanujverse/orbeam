@@ -1,6 +1,6 @@
 [package]
 name = "airplay-sender"
-version = "0.11.0"
+version = "1.0.0"
 edition = "2021"
 description = "Orbeam plays the sound of a Windows PC on a HomePod"
 license = "GPL-3.0-only"
